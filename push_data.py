@@ -41,7 +41,7 @@ class NetworkDataExtract():
             self.database=database
             self.collection=collection
             
-            self.mongo_client=pymongo.MongoClient(MONGO_DB_URL)
+            self.mongo_client=pymongo.MongoCgitlient(MONGO_DB_URL)
             self.database=self.mongo_client[self.database]
             self.collection=self.database[self.collection]
             self.collection.insert_many(self.records)
